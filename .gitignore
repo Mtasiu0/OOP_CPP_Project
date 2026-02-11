@@ -37,3 +37,11 @@ lib/nana/
 /guidelines.txt
 /*.pdf
 /Makefile
+
+# Submission helper files (not part of actual project)
+SUBMISSION_SUMMARY.md
+SUBMISSION_CHECKLIST.md
+SUBMISSION_GUIDE.md
+CLASS_SUBMISSION_STEPS.md
+submit.ps1
+submit.sh
