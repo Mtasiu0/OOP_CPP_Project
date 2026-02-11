@@ -39,6 +39,7 @@ lib/nana/
 /Makefile
 
 # Submission helper files (not part of actual project)
+SUBMIT.md
 SUBMISSION_SUMMARY.md
 SUBMISSION_CHECKLIST.md
 SUBMISSION_GUIDE.md
