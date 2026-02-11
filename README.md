@@ -9,7 +9,7 @@ A professional C++ travel booking application featuring both a **Console Interfa
 | Field | Value |
 |-------|-------|
 | **Course** | Object-Oriented Programming with C++ |
-| **Author** | Muhammad Tasiu |
+| **Author** | Muhammad Tasiu-20231723, Muhammad Auwal-20231925, Muhammad Lele-20231940 |
 | **Date** | January 2026 |
 | **Language** | C++17 |
 | **GUI Framework** | Nana C++ Library |
