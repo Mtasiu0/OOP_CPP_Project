@@ -1,2 +1,5 @@
 # Booking data format: TYPE|bookingId|userId|date|price|...specific fields...
 HOTEL|1|1|2026-01-21|1560|5|0|0|2|3|Muhammad
+FLIGHT|2|2|2026-01-23|15600|9|10|First|John and friends
+HOTEL|3|2|2026-01-23|3500|6|2026-02-23|2026-02-30|10|20|Friends and co
+FLIGHT|4|2|2026-01-23|1425|3|5|First|user

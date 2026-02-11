@@ -1,6 +1,6 @@
 /**
  * @file main.cpp
- * @author [Your Name]
+ * @author  Muhammad Tasiu
  * @date 2026-01-21
  * @brief Entry point for the Travel Booking System
  * 

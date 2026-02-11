@@ -1,6 +1,6 @@
 /**
  * @file BookingSystem.h
- * @author [Your Name]
+ * @author Muhammad Tasiu
  * @date 2026-01-21
  * @brief Main booking system class managing all operations
  * 

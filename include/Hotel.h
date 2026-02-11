@@ -1,6 +1,6 @@
 /**
  * @file Hotel.h
- * @author [Your Name]
+ * @author Muhammad Tasiu
  * @date 2026-01-21
  * @brief Hotel class derived from Bookable
  * 

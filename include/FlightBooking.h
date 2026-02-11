@@ -1,6 +1,6 @@
 /**
  * @file FlightBooking.h
- * @author [Your Name]
+ * @author Muhammad Tasiu
  * @date 2026-01-21
  * @brief FlightBooking class derived from Booking
  * 

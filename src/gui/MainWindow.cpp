@@ -1,6 +1,6 @@
 /**
  * @file MainWindow.cpp
- * @author [Your Name]
+ * @author Muhammad Tasiu
  * @date 2026-01-21
  * @brief Full implementation of the main application window with all features
  */

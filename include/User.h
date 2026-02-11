@@ -1,6 +1,6 @@
 /**
  * @file User.h
- * @author [Your Name]
+ * @author Muhammad Tasiu
  * @date 2026-01-21
  * @brief User class for user management
  * 

@@ -1,6 +1,6 @@
 /**
  * @file Hotel.cpp
- * @author [Your Name]
+ * @author Muhammad Tasiu
  * @date 2026-01-21
  * @brief Implementation of Hotel class
  */

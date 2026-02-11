@@ -1,6 +1,6 @@
 /**
  * @file Bookable.h
- * @author [Your Name]
+ * @author Muhammad Tasiu
  * @date 2026-01-21
  * @brief Abstract base class for all bookable items (flights, hotels)
  * 

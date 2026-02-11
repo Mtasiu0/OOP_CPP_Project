@@ -1,15 +1,15 @@
-# 🌍 TravelBook - Premium Travel Booking System
+# TravelBook - Premium Travel Booking System
 
 A professional C++ travel booking application featuring both a **Console Interface** and a **Premium GUI** built with the Nana C++ Library. Demonstrates advanced Object-Oriented Programming concepts with a focus on clean architecture and code reusability.
 
 ---
 
-## 📋 Project Information
+## Project Information
 
 | Field | Value |
 |-------|-------|
 | **Course** | Object-Oriented Programming with C++ |
-| **Author** | [Your Name] |
+| **Author** | Muhammad Tasiu |
 | **Date** | January 2026 |
 | **Language** | C++17 |
 | **GUI Framework** | Nana C++ Library |
@@ -17,16 +17,16 @@ A professional C++ travel booking application featuring both a **Console Interfa
 
 ---
 
-## ✨ Features
+## Features
 
 ### Core Functionality
-- ✈️ **Flight Booking**: Search and book flights by origin/destination with seat class selection
-- 🏨 **Hotel Booking**: Search and book hotels by city and star rating
-- 🔗 **Smart Recommendations**: After booking a flight, automatically suggests hotels at your destination
-- 👤 **User Management**: Register, login, and manage your profile
-- 📋 **Booking Management**: View all bookings with the ability to cancel
-- 💾 **Data Persistence**: All data saved to text files automatically
-- 🎨 **Premium GUI**: Dark-themed modern interface with professional styling
+-  **Flight Booking**: Search and book flights by origin/destination with seat class selection
+-  **Hotel Booking**: Search and book hotels by city and star rating
+-  **Smart Recommendations**: After booking a flight, automatically suggests hotels at your destination
+-  **User Management**: Register, login, and manage your profile
+-  **Booking Management**: View all bookings with the ability to cancel
+-  **Data Persistence**: All data saved to text files automatically
+-  **Premium GUI**: Dark-themed modern interface with professional styling
 
 ### User Interface Options
 
@@ -37,7 +37,7 @@ A professional C++ travel booking application featuring both a **Console Interfa
 
 ---
 
-## 🎓 OOP Concepts Demonstrated
+## OOP Concepts Demonstrated
 
 ### Class Hierarchy
 
@@ -72,7 +72,7 @@ MainWindow (GUI)
 
 ---
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 ### Directory Structure
 
@@ -142,7 +142,7 @@ OOP_CPP_Project/
 
 ---
 
-## 🔧 Building the Project
+## Building the Project
 
 ### Prerequisites
 
@@ -192,7 +192,7 @@ g++ -std=c++17 -Wall -Wextra -I include -o TravelBooking src/*.cpp
 
 ---
 
-## 🚀 Running the Application
+## Running the Application
 
 ### GUI Version (Recommended)
 ```bash
@@ -240,7 +240,7 @@ When you book a flight:
 
 ---
 
-## 🧪 Test Data
+## Test Data
 
 ### Test Accounts
 
@@ -268,7 +268,7 @@ When you book a flight:
 
 ---
 
-## 📁 Data File Formats
+## Data File Formats
 
 All data is stored in pipe-delimited text files in the `data/` directory.
 
@@ -299,7 +299,7 @@ HOTEL|2|2|2026-01-21|700.0|1|2026-02-15|2026-02-17|1|2|John Doe
 
 ---
 
-## 🎨 GUI Styling (Premium Theme)
+## GUI Styling (Premium Theme)
 
 The GUI uses a custom dark theme with premium styling:
 
@@ -320,7 +320,7 @@ text:        #FFFFFF  // White text
 
 ---
 
-## ⚙️ Technical Details
+## Technical Details
 
 ### Memory Management
 - Uses `std::unique_ptr` for automatic resource cleanup
@@ -338,7 +338,7 @@ text:        #FFFFFF  // White text
 
 ---
 
-## ⚠️ Known Limitations
+## Known Limitations
 
 | Limitation | Reason |
 |------------|--------|
@@ -349,7 +349,7 @@ text:        #FFFFFF  // White text
 
 ---
 
-## 🛠️ Dependencies
+## Dependencies
 
 | Dependency | Version | Purpose |
 |------------|---------|---------|
@@ -358,28 +358,3 @@ text:        #FFFFFF  // White text
 | Nana | Latest | GUI framework (optional for GUI version) |
 | CMake | 3.15+ | Build system (optional) |
 
----
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/new-feature`)
-3. Commit your changes (`git commit -am 'Add new feature'`)
-4. Push to the branch (`git push origin feature/new-feature`)
-5. Create a Pull Request
-
----
-
-## 📝 License
-
-This project is created for educational purposes as part of an Object-Oriented Programming course.
-
----
-
-## 📞 Contact
-
-For questions about this project, contact the course instructor or submit an issue on the repository.
-
----
-
-*Happy Travels! ✈️ 🏨 Built with ❤️ using C++ and OOP principles.*
